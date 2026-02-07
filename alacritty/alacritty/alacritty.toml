@@ -1,0 +1,43 @@
+# --- CONFIGURACIÓN ALACRITTY 2026 ---
+
+[window]
+# Opacidad: 0.0 invisible, 1.0 opaco
+opacity = 0.85
+# Decoraciones: "full" para tener botones, "none" para look minimalista
+decorations = "full"
+# Título de la ventana
+title = "Alacritty"
+# Clase para que Picom la identifique fácilmente
+class = { instance = "Alacritty", general = "Alacritty" }
+
+[window.padding]
+x = 12
+y = 12
+
+[font]
+# Cambia "JetBrainsMono Nerd Font" por la que tengas instalada
+normal = { family = "Mononoki Nerd Font", style = "Regular" }
+bold = { family = "Mononoki Nerd Font", style = "Bold" }
+italic = { family = "Mononoki Nerd Font", style = "Italic" }
+bold_italic = { family = "Mononoki Nerd Font", style = "Bold Italic" }
+# Tamaño de fuente (usa .0 para que sea flotante)
+size = 15.0
+
+[cursor]
+# Estilo del cursor: Block, Underline, Beam
+style = { shape = "Beam", blinking = "On" }
+# Tiempo de parpadeo en milisegundos
+blink_interval = 500
+
+[colors.primary]
+# Un esquema oscuro tipo Tokyo Night que va genial con transparencia
+background = "#1a1b26"
+foreground = "#c0caf5"
+
+[colors.cursor]
+text = "#1a1b26"
+cursor = "#c0caf5"
+
+[terminal.shell]
+# Esto asegura que use tu shell por defecto (zsh o bash)
+program = "/bin/zsh"
